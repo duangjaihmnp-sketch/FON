@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="utf-8">
+<title>ເວັບຄູ່ຮັກຂອງພວກເຮົາ</title>
+<meta name="description" content="ເວັບໄຊທ໌ສ່ວນຕົວຂອງຄູ່ຮັກ ມີຕົວນັບຈຳນວນວັນທີ່ຢູ່ນຳກັນ, ນັບຖອຍຫຼັງວັນຄົບຮອບ, ເລື່ອງລາວຄວາມຮັກ ແລະ ໄລຍະເວລາເຫດການສຳຄັນ. ສີຊົມພູອ່ອນ ແລະ ຕົວອັກສອນລາວ. ຄ້າຍ wedding or anniversary page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6f7;--card:#ffffff;--ink:#3a2229;--muted:#8a6a72;--accent:#e0566f;--soft:#ffe1e6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1217;--card:#2a1b21;--ink:#f7e8ec;--muted:#c49aa5;--accent:#ff7d96;--soft:#3b2530;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d1217;--card:#2a1b21;--ink:#f7e8ec;--muted:#c49aa5;--accent:#ff7d96;--soft:#3b2530;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Lao",system-ui,sans-serif;line-height:1.7}
+main{max-width:640px;margin:0 auto;padding:24px 18px 48px}
+.hero{text-align:center;padding:40px 8px 24px}
+.heart{font-size:44px}
+h1{font-size:2rem;margin:8px 0;color:var(--accent)}
+.sub{color:var(--muted);margin:0}
+.card{background:var(--card);border-radius:20px;padding:22px;margin-top:18px;box-shadow:0 4px 18px rgba(224,86,111,.12)}
+h2{margin:0 0 10px;font-size:1.2rem;color:var(--accent)}
+.count{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.box{background:var(--soft);border-radius:14px;padding:12px 14px;min-width:70px;text-align:center}
+.box b{display:block;font-size:1.6rem}
+.box span{font-size:.8rem;color:var(--muted)}
+.big{text-align:center;font-size:2.4rem;font-weight:700;color:var(--accent);margin:0}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--soft)}
+.tl li{position:relative;margin-bottom:16px;padding-left:12px}
+.tl li::before{content:"";position:absolute;left:-26px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.tl small{color:var(--muted);display:block}
+.msg{font-style:italic;text-align:center}
+footer{text-align:center;color:var(--muted);font-size:.85rem;margin-top:28px}
+.fl{position:fixed;top:-30px;font-size:24px;animation:fall 3s linear forwards;pointer-events:none;z-index:20}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.6}}
+.btn{display:block;margin:12px auto 0;border:0;border-radius:999px;background:var(--accent);color:#fff;font:inherit;font-weight:600;padding:10px 22px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.cd{aspect-ratio:1;border:0;border-radius:12px;background:var(--soft);color:var(--muted);font-size:1.6rem;cursor:pointer}
+.cd.on{background:var(--card);outline:2px solid var(--accent)}
+.sweet{min-height:3.4em;text-align:center;margin:0}
+input{width:100%;font:inherit;padding:10px 12px;border-radius:12px;border:2px solid var(--soft);background:var(--bg);color:var(--ink)}
+.pcards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.pc{background:var(--soft);border-radius:16px;padding:14px;text-align:center;min-height:130px}
+.pc .em{font-size:2.2rem}
+.pc .nm{font-weight:700;color:var(--accent)}
+.pc .tx{overflow-wrap:anywhere}
+.pc .tm{font-size:.75rem;color:var(--muted)}
+.pc.me{outline:2px solid var(--accent)}
+.chip{border:0;border-radius:999px;background:var(--soft);color:var(--ink);font:inherit;padding:6px 14px;cursor:pointer}
+.chip.on{background:var(--accent);color:#fff}
+.moods{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.moods button{font-size:1.5rem;border:0;border-radius:12px;background:var(--soft);padding:4px 8px;cursor:pointer}
+.moods button.on{outline:2px solid var(--accent)}
+.note{padding:8px 12px;border-radius:14px;background:var(--soft);margin-top:8px;overflow-wrap:anywhere}
+.note small{color:var(--muted);display:block}
+.row{display:flex;gap:8px;margin-top:8px}
+.row .btn{margin:0;white-space:nowrap}
+.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.ph{margin:0;position:relative}
+.ph .x{position:absolute;top:6px;right:6px;border:0;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font:inherit;font-size:.8rem;padding:2px 9px;cursor:pointer}
+.li{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:14px;background:var(--soft);margin-top:8px}
+.li span{flex:1;overflow-wrap:anywhere}
+.li small{color:var(--muted);white-space:nowrap}
+.li .xb{border:0;background:none;color:var(--muted);cursor:pointer;font:inherit}
+.li.done span{text-decoration:line-through;color:var(--muted)}
+.li .ck{border:0;background:none;font-size:1.2rem;cursor:pointer;padding:0}
+body{background:linear-gradient(170deg,var(--bg),var(--soft) 140%) fixed}
+main{padding-bottom:100px}
+.hero{background:linear-gradient(135deg,var(--accent),#ff9fb2);color:#fff;border-radius:0 0 34px 34px;margin:-24px -18px 8px;padding:52px 18px 34px}
+.hero h1{color:#fff;font-size:2.1rem}.hero .sub{color:rgba(255,255,255,.92)}.heart{font-size:54px}
+.card{border-radius:24px;box-shadow:0 6px 24px rgba(224,86,111,.14)}
+h2{font-size:1.1rem}
+.btn{padding:12px 26px;font-size:1rem}
+input{font-size:16px}
+[data-hide]{display:none!important}
+.nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--soft);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 -4px 18px rgba(0,0,0,.08)}
+.nav button{flex:1;border:0;background:none;color:var(--muted);font:inherit;font-size:.72rem;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;cursor:pointer}
+.nav button b{font-size:1.45rem;font-weight:400}
+.nav button.on{color:var(--accent);font-weight:700}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;z-index:40;max-width:90vw;text-align:center}
+.bar{height:14px;border-radius:99px;background:var(--soft);overflow:hidden;margin:10px 0}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .5s}
+.ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.ph .cap{font-size:.8rem;color:var(--muted);text-align:center;margin-top:4px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div class="heart" id="hh" role="button" tabindex="0" style="cursor:pointer">💕</div>
+<h1 id="names"></h1>
+<p class="sub" id="since"></p>
+</section>
+
+<section class="card">
+<h2>ພວກເຮົາຢູ່ນຳກັນມາແລ້ວ</h2>
+<p class="big" id="days"></p>
+<p class="sub" style="text-align:center">ວັນ</p>
+<div class="count" id="hms" style="margin-top:12px"></div>
+</section>
+
+<section class="card">
+<h2>ນັບຖອຍຫຼັງວັນຄົບຮອບ</h2>
+<p class="big" id="next"></p>
+<p class="sub" style="text-align:center" id="nextLabel"></p>
+</section>
+
+<section class="card">
+<h2>ເລື່ອງລາວຂອງພວກເຮົາ</h2>
+<p id="story"></p>
+</section>
+
+<section class="card">
+<h2>ເສັ້ນທາງຂອງພວກເຮົາ</h2>
+<ul class="tl" id="tl"></ul>
+</section>
+
+<section class="card">
+<h2>ຄຳເວົ້າຈາກໃຈ</h2>
+<p class="msg" id="msg"></p>
+</section>
+
+<section class="card">
+<h2>🎁 ຄຳຫວານສຸ່ມ</h2>
+<p class="sweet" id="sw">ກົດປຸ່ມເພື່ອຮັບຄຳຫວານ</p>
+<button class="btn" id="swb">ສຸ່ມຄຳຫວານ</button>
+</section>
+
+<section class="card">
+<h2>🃏 ເກມຈັບຄູ່ຫົວໃຈ</h2>
+<p class="sub">ແຕະເພື່ອເປີດບັດ ແລ້ວຈັບຄູ່ໃຫ້ຄົບ 8 ຄູ່</p>
+<div class="grid" id="grid"></div>
+<p class="sweet" id="gm" style="min-height:1.7em;margin-top:10px"></p>
+<button class="btn" id="rs">ເລີ່ມໃຫມ່</button>
+</section>
+<section class="card"><h2>🎲 ສຸ່ມໄອເດຍ</h2>
+<div class="row" style="flex-wrap:wrap;justify-content:center"><button class="chip" data-k="f">ກິນຫຍັງດີ 🍜</button><button class="chip" data-k="g">ໄປໄສດີ 📍</button><button class="chip" data-k="q">ຄຳຖາມຄູ່ຮັກ 💭</button></div>
+<p class="big" style="font-size:1.3rem;margin-top:14px" id="pk">?</p></section>
+
+<section class="card"><h2>📅 ວັນສຳຄັນຂອງພວກເຮົາ</h2>
+<div class="row"><input id="dt" maxlength="50" placeholder="ຊື່ວັນ ເຊັ່ນ ວັນເກີດ"><input id="dd" type="date" style="width:auto"></div>
+<button class="btn" id="dadd">ເພີ່ມວັນ</button><div id="dl"></div></section>
+
+<section class="card"><h2>✅ ລາຍການທີ່ຢາກເຮັດນຳກັນ</h2>
+<div class="row"><input id="bt" maxlength="80" placeholder="ຢາກເຮັດ..."><button class="btn" id="badd">ເພີ່ມ</button></div><div id="bl"></div></section>
+
+<section class="card" id="photos">
+<h2>📸 ຮູບຂອງພວກເຮົາ</h2>
+<div id="up" hidden>
+<input id="cap" maxlength="60" placeholder="ຄຳບັນຍາຍຮູບ (ບໍ່ໃສ່ກໍໄດ້)">
+<button class="btn" id="upb">ເພີ່ມຮູບ 📷</button>
+<input type="file" id="fi" accept="image/*" hidden>
+</div>
+<p class="sub" id="ps" style="text-align:center;margin-top:8px"></p>
+<div class="pg" id="pg"></div>
+</section>
+
+<section class="card">
+<h2>🎵 ກ່ອງດົນຕີຫົວໃຈ</h2>
+<p class="sub" style="text-align:center">ທຳນອງນ້ອຍໆທີ່ແຕ່ງໃຫ້ສອງເຮົາ</p>
+<button class="btn" id="mu">▶ ເປີດເພງ</button>
+</section>
+
+<section class="card"><h2>💰 ແບ່ງຄ່າໃຊ້ຈ່າຍ</h2>
+<p class="sub" id="bal" style="text-align:center;font-weight:600">ຍັງບໍ່ມີລາຍການ</p>
+<div class="row"><input id="et" maxlength="50" placeholder="ຈ່າຍຄ່າຫຍັງ"><input id="ea" type="number" inputmode="decimal" placeholder="₭" style="width:110px"></div>
+<button class="btn" id="eadd">ບັນທຶກວ່າຂ້ອຍຈ່າຍ</button><div id="el"></div></section>
+
+<section class="card"><h2>🐷 ເງິນເກັບນຳກັນ</h2>
+<p class="sub" id="gtl" style="text-align:center">ຍັງບໍ່ໄດ້ຕັ້ງເປົ້າ</p><div class="bar"><i id="gbar"></i></div>
+<div class="row"><input id="gn" maxlength="40" placeholder="ເກັບເພື່ອ... ເຊັ່ນ ທ່ຽວ"><input id="gt" type="number" inputmode="numeric" placeholder="ເປົ້າ ₭" style="width:120px"></div>
+<button class="btn" id="gset" style="background:var(--soft);color:var(--ink)">ຕັ້ງເປົ້າ</button>
+<div class="row"><input id="sv" type="number" inputmode="numeric" placeholder="ເງິນທີ່ເກັບເພີ່ມ ₭"><button class="btn" id="sadd">ເກັບ</button></div><div id="sl"></div></section>
+
+<section class="card" id="cloud">
+<h2>☁️ ຊິງຂໍ້ມູນ (Firebase Realtime Database)</h2>
+<p class="sub" id="cst">ຍັງບໍ່ໄດ້ເຊື່ອມຕໍ່</p>
+<input id="fu" placeholder="https://xxxx-default-rtdb.firebaseio.com" autocomplete="off" autocapitalize="off" style="margin-top:8px">
+<input id="fc" type="password" placeholder="ລະຫັດຫ້ອງ (ໃຊ້ຄືກັນທັງສອງເຄື່ອງ)" autocomplete="off" style="margin-top:8px">
+<div class="row"><button class="btn" id="fsave">ບັນທຶກ &amp; ເຊື່ອມ</button><button class="btn" id="fdel" style="background:var(--soft);color:var(--ink)">ລຶບການເຊື່ອມ</button></div>
+<p class="sub" style="margin-top:10px;font-size:.85rem">ໃສ່ URL ຂອງ Firebase Realtime Database (ບໍ່ຕ້ອງມີ / ຕໍ່ທ້າຍ) ແລະ ລະຫັດຫ້ອງດຽວກັນທັງສອງເຄື່ອງ ຂໍ້ມູນຈະຊິງກັນໃນເວລາຈິງ.</p>
+</section>
+
+<section class="card" id="live">
+<h2>💞 ສະຖານະຂອງພວກເຮົາ</h2>
+<p class="sub" id="lst">ກຳລັງເຊື່ອມຕໍ່...</p>
+<p style="text-align:center;margin:8px 0">ເຈົ້າແມ່ນໃຜ? <button class="chip" id="wa"></button> <button class="chip" id="wb"></button></p>
+<div class="pcards"><div class="pc" id="pa"></div><div class="pc" id="pb"></div></div>
+<div id="edit" hidden>
+<div class="moods" id="moods"></div>
+<input id="stx" maxlength="80" placeholder="ຕອນນີ້ເຈົ້າກຳລັງເຮັດຫຍັງ / ຮູ້ສຶກແນວໃດ?">
+<button class="btn" id="ssv">ອັບເດດສະຖານະຂອງຂ້ອຍ</button>
+</div>
+<h2 style="margin-top:22px">💌 ຂໍ້ຄວາມຫາກັນ</h2>
+<div class="row"><input id="mtx" maxlength="200" placeholder="ຂຽນຫາກັນ..."><button class="btn" id="msd">ສົ່ງ</button></div>
+<button class="btn" id="png">ຄິດຮອດ 💕</button>
+<div id="notes"></div>
+</section>
+<p class="sub" style="text-align:center;margin-top:14px">ເຄັດລັບ: ແຕະຫົວໃຈ 💕 ດ້ານເທິງ ມີເຊີນໄພ</p>
+<footer id="foot"></footer>
+</main>
+<script>
+// ===== ແກ້ໄຂຂໍ້ມູນຢູ່ບ່ອນນີ້ =====
+var C={
+ a:"ດວງໃຈ", b:"ນ້ຳຝົນ",
+ start:"2026-12-14",
+ story:"ດວງໃຈ ແລະ ນ້ຳຝົນ ເລີ່ມຕົ້ນເລື່ອງຮັກໃນວັນທີ 14 ທັນວາ 2026. ມື້ທຳມະດາມື້ໜຶ່ງທີ່ກາຍເປັນມື້ພິເສດທີ່ສຸດ. ນີ້ຄືພຽງບົດທຳອິດ, ແລະ ພວກເຮົາຢາກຂຽນບົດຕໍ່ໄປນຳກັນທຸກວັນ.",
+ events:[
+  ["2026-12-14","ວັນທີ່ເລີ່ມຕົ້ນ","ດວງໃຈ ແລະ ນ້ຳຝົນ ເລີ່ມຄົບກັນຢ່າງເປັນທາງການ 💕"],
+  ["2026-12-19","ສ້າງເວັບຂອງພວກເຮົາ","ມື້ທີ່ເລີ່ມເກັບຄວາມຊົງຈຳໄວ້ໃນບ່ອນດຽວກັນ"],
+  ["2027-12-14","ຄົບຮອບ 1 ປີ","ມື້ທີ່ພວກເຮົາລໍຖ້າຢູ່ ຈະສະຫຼອງນຳກັນ 🎉"]
+ ],
+ msg:"ຂອບໃຈທີ່ເຂົ້າມາໃນຊີວິດຂອງກັນ. ຂໍໃຫ້ທຸກວັນຕໍ່ຈາກນີ້ເຕັມໄປດ້ວຍຄວາມສຸກ ແລະ ຮອຍຍິ້ມຂອງເຮົາສອງຄົນ."
+};
+// ==================================
+function $(i){return document.getElementById(i)}
+var s=new Date(C.start+"T00:00:00");
+$("names").textContent=C.a+" ❤ "+C.b;
+$("since").textContent="ເລີ່ມຄົບກັນ "+s.toLocaleDateString("lo-LA",{year:"numeric",month:"long",day:"numeric"});
+$("story").textContent=C.story;
+$("msg").textContent="“"+C.msg+"”";
+$("foot").textContent="ເຮັດດ້ວຍຄວາມຮັກ · "+C.a+" & "+C.b;
+$("tl").innerHTML=C.events.map(function(e){
+ var d=new Date(e[0]+"T00:00:00").toLocaleDateString("lo-LA",{year:"numeric",month:"short",day:"numeric"});
+ return "<li><b>"+e[1]+"</b><small>"+d+"</small>"+e[2]+"</li>";
+}).join("");
+function tick(){
+ var n=new Date(),ms=n-s;
+ var d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,sec=Math.floor(ms/1e3)%60;
+ $("days").textContent=d.toLocaleString("en-US");
+ $("hms").innerHTML=[[h,"ຊົ່ວໂມງ"],[m,"ນາທີ"],[sec,"ວິນາທີ"]].map(function(x){return '<div class="box"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join("");
+ var y=n.getFullYear(),a=new Date(y,s.getMonth(),s.getDate());
+ if(a<new Date(n.getFullYear(),n.getMonth(),n.getDate()))a=new Date(y+1,s.getMonth(),s.getDate());
+ var left=Math.round((a-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+ $("next").textContent=left===0?"🎉 ມື້ນີ້!":left+" ວັນ";
+ $("nextLabel").textContent="ຄົບຮອບປີທີ "+(a.getFullYear()-s.getFullYear());
+}
+tick();setInterval(tick,1000);
+function rain(){for(var i=0;i<26;i++){var f=document.createElement("span");f.className="fl";f.textContent=["💕","❤️","💖","🌹"][i%4];f.style.left=Math.random()*95+"vw";f.style.animationDelay=Math.random()*1.2+"s";document.body.appendChild(f);(function(x){setTimeout(function(){x.remove()},4500)})(f)}}
+$("hh").onclick=rain;
+$("hh").onkeydown=function(e){if(e.key==="Enter"||e.key===" ")rain()};
+var S=["ຮອຍຍິ້ມຂອງເຈົ້າເຮັດໃຫ້ທຸກມື້ສົດໃສ","ຢູ່ກັບເຈົ້າ ເວລາຜ່ານໄປໄວຫຼາຍ","ເຈົ້າຄືຄົນທີ່ເຮັດໃຫ້ໃຈຂ້ອຍສະຫງົບ","ຂອບໃຈທີ່ເຂົ້າໃຈກັນສະເໝີ","ມື້ໃດບໍ່ໄດ້ເຫັນເຈົ້າ ກໍຄິດຮອດ","ເຈົ້າຄືເຫດຜົນທີ່ຂ້ອຍຢາກເປັນຄົນດີຂຶ້ນ","ຮັກເຈົ້າແບບທີ່ເຈົ້າເປັນ","ອະນາຄົດຂອງພວກເຮົາ ຂ້ອຍຫວັງໄວ້ສູງ"],last=-1;
+$("swb").onclick=function(){var i;do{i=Math.floor(Math.random()*S.length)}while(i===last);last=i;$("sw").textContent="💌 "+S[i]};
+var em=["💕","🌹","🍓","🌙","☀️","🎀","🍫","🐱"],first=null,lock=false,found=0,moves=0;
+function build(){var a=em.concat(em).sort(function(){return Math.random()-.5});$("grid").innerHTML="";found=0;moves=0;first=null;lock=false;$("gm").textContent="";a.forEach(function(e){var b=document.createElement("button");b.className="cd";b.dataset.e=e;b.textContent="?";b.onclick=function(){flip(b)};$("grid").appendChild(b)})}
+function flip(b){if(lock||b.classList.contains("on"))return;b.classList.add("on");b.textContent=b.dataset.e;if(!first){first=b;return}moves++;if(first.dataset.e===b.dataset.e){found++;first=null;if(found===8){$("gm").textContent="🎉 ເກັ່ງຫຼາຍ! ໃຊ້ "+moves+" ຄັ້ງ";rain()}}else{lock=true;var f=first;first=null;setTimeout(function(){f.classList.remove("on");f.textContent="?";b.classList.remove("on");b.textContent="?";lock=false},700)}}
+$("rs").onclick=build;build();
+var DB=null,me=null,ST={},curMood="😊",MOODS=["😊","🥰","😍","😴","😢","😤","🍜","🤒"];
+try{me=localStorage.getItem("me")}catch(e){}
+if(me!=="a"&&me!=="b")me=null;
+function nm(k){return k==="a"?C.a:C.b}
+function ago(t){if(!t)return"";var m=Math.floor((Date.now()-t)/6e4);if(m<1)return"ຕອນນີ້";if(m<60)return m+" ນາທີກ່ອນ";var h=Math.floor(m/60);if(h<24)return h+" ຊົ່ວໂມງກ່ອນ";return Math.floor(h/24)+" ວັນກ່ອນ"}
+function mk(c,t){var e=document.createElement("div");e.className=c;e.textContent=t;return e}
+function renderCards(){["a","b"].forEach(function(k){var c=ST[k]||{},p=$("p"+k);p.className="pc"+(me===k?" me":"");p.innerHTML="";p.appendChild(mk("em",c.mood||"💭"));p.appendChild(mk("nm",nm(k)+(me===k?" (ເຈົ້າ)":"")));p.appendChild(mk("tx",c.text||"ຍັງບໍ່ມີສະຖານະ"));p.appendChild(mk("tm",ago(c.ts)))})}
+function renderWho(){$("wa").textContent=C.a;$("wb").textContent=C.b;$("wa").className="chip"+(me==="a"?" on":"");$("wb").className="chip"+(me==="b"?" on":"");$("edit").hidden=!me;renderCards()}
+function pick(k){me=k;try{localStorage.setItem("me",k)}catch(e){}renderWho()}
+$("wa").onclick=function(){pick("a")};$("wb").onclick=function(){pick("b")};
+function renderMoods(){var m=$("moods");m.innerHTML="";MOODS.forEach(function(x){var b=document.createElement("button");b.textContent=x;b.className=x===curMood?"on":"";b.onclick=function(){curMood=x;renderMoods()};m.appendChild(b)})}
+renderMoods();renderWho();setInterval(renderCards,60000);
+function msg(t){$("lst").textContent=t}
+function needDb(){if(!DB){msg("ຍັງບໍ່ໄດ້ເຊື່ອມ Firebase — ໃສ່ URL ແລະ ລະຫັດຫ້ອງໃນແຖບ ‘ເຮົາ’ ກ່ອນ");return true}if(!me){msg("ເລືອກກ່ອນວ່າເຈົ້າແມ່ນໃຜ");return true}return false}
+$("ssv").onclick=function(){if(needDb())return;var t=$("stx").value.trim();DB.doc("status/"+me).set({mood:curMood,text:t,ts:Date.now()}).then(function(){msg("ອັບເດດແລ້ວ ✅");$("stx").value=""}).catch(function(){msg("ບັນທຶກບໍ່ໄດ້ — ອາດບໍ່ມີສິດແກ້ໄຂ")})};
+function send(text,kind){if(needDb())return;DB.collection("notes").add({from:me,text:text,kind:kind,ts:Date.now()}).catch(function(){msg("ສົ່ງບໍ່ໄດ້ — ອາດບໍ່ມີສິດແກ້ໄຂ")})}
+$("msd").onclick=function(){var t=$("mtx").value.trim();if(!t)return;send(t,"msg");$("mtx").value=""};
+$("mtx").onkeydown=function(e){if(e.key==="Enter")$("msd").click()};
+$("png").onclick=function(){send("ຄິດຮອດເຈົ້າ 💕","ping");rain()};
+function renderNotes(docs){var n=$("notes");n.innerHTML="";docs.forEach(function(d){var v=d.data();var el=document.createElement("div");el.className="note";var s=document.createElement("small");s.textContent=(v.from==="a"||v.from==="b"?nm(v.from):"?")+" · "+ago(v.ts);el.appendChild(s);el.appendChild(document.createTextNode(String(v.text||"")));n.appendChild(el)})}
+(async function(){var t=setTimeout(function(){if(!DB)msg("ຍັງບໍ່ໄດ້ເຊື່ອມ Firebase — ໃສ່ URL ແລະ ລະຫັດຫ້ອງໃນແຖບ ‘ເຮົາ’")},10000);try{DB=await fbConnect()}catch(e){}clearTimeout(t);if(!DB){msg("ຍັງບໍ່ໄດ້ເຊື່ອມ Firebase — ໃສ່ URL ແລະ ລະຫັດຫ້ອງໃນແຖບ ‘ເຮົາ’");return}msg("ເຊື່ອມຕໍ່ແລ້ວ ✅ ສະຖານະອັບເດດສົດໆ");var t0=Date.now();if(window.onDb)window.onDb();DB.collection("status").onSnapshot(function(s){s.docs.forEach(function(d){ST[d.id]=d.data()});renderCards()},function(){msg("ອ່ານສະຖານະບໍ່ໄດ້")});DB.collection("notes").orderBy("ts","desc").limit(15).onSnapshot(function(s){renderNotes(s.docs);s.docChanges().forEach(function(c){var v=c.doc.data();if(c.type==="added"&&v&&v.ts>t0&&v.from!==me)rain()})},function(){msg("ອ່ານຂໍ້ຄວາມບໍ່ໄດ້")})})();
+</script>
+<script>
+function fbStore(k,v){try{if(v===null)localStorage.removeItem(k);else if(v!==undefined)localStorage.setItem(k,v);return localStorage.getItem(k)}catch(e){return null}}
+function mkDB(base,room){
+ var root=base+"/couple/"+encodeURIComponent(room),D={},subs=[],fails=0;
+ function api(m,p,b){return fetch(root+(p?"/"+p:"")+".json",{method:m,headers:b!==undefined?{"Content-Type":"application/json"}:undefined,body:b!==undefined?JSON.stringify(b):undefined}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})}
+ function slice(p){var o=D;p.split("/").forEach(function(k){o=o&&typeof o==="object"?o[k]:undefined});return o===undefined?null:o}
+ function snap(id,v){return{id:id,exists:v!=null,data:function(){return v==null?undefined:v}}}
+ function refresh(){return a
